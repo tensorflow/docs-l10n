@@ -69,7 +69,7 @@ TensorFlow Lite for Microcontrollers 是 TensorFlow Lite 的一个实验性移�
 
 ### 可移植参考代码
 
-如果您还没有考虑具体的的微控制器平台，或者只想在开始移植之前试用代码，最简单的方法是[下载与平台无关的参考代码](https://drive.google.com/open?id=1cawEQAkqquK_SO4crReDYqf_v7yAwOY8)。
+如果您还没有考虑具体的微控制器平台，或者只想在开始移植之前试用代码，最简单的方法是[下载与平台无关的参考代码](https://drive.google.com/open?id=1cawEQAkqquK_SO4crReDYqf_v7yAwOY8)。
 
 归档中有很多文件夹，每个文件夹只包含构建一个二进制文件所需的源文件。每个文件夹都有一个简单的 Makefile 文件，您应该能够将文件加载到几乎任何 IDE 中并构建它们。我们还提供了已经设置好的 [Visual Studio Code](https://code.visualstudio.com/) 项目文件，因此您可以轻松地在跨平台 IDE 中浏览代码。
 
