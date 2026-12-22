@@ -12,7 +12,7 @@
     `tflite_convert` 作为 Python 包的一部分被安装。简便起见，以下所有示例使用 `tflite_convert` 指代。
     *   示例: `tflite_convert --output_file=...`
 *   `bazel`: 为了使用最新版本的 TensorFlow Lite Converter，你可以使用
-    [pip](https://tensorflow.google.cn/install/pip) 或[克隆 TensorFlow 仓库](https://tensorflow.google.cn/install/source) 来安装并使用 nightly 版本的的 `bazel`。
+    [pip](https://tensorflow.google.cn/install/pip) 或[克隆 TensorFlow 仓库](https://tensorflow.google.cn/install/source) 来安装并使用 nightly 版本的 `bazel`。
     *   示例: `bazel run //tensorflow/lite/python:tflite_convert ----output_file=...`
 
 ### 在低于 1.9 版本的 TensorFlow 中转换模型  <a name="pre_tensorflow_1.9"></a>

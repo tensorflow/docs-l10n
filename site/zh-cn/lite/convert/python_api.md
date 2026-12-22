@@ -19,7 +19,7 @@
 注意: 在 TensorFlow Lite 2.0 中有一个不同版本的
 `TFLiteConverter` API， 该 API 只包含了
 [`from_concrete_function`](https://tensorflow.google.cn/versions/r2.0/api_docs/python/tf/lite/TFLiteConverter#from_concrete_function)。
-本文中用到的的新版本 API 可以通过 pip 安装
+本文中用到的新版本 API 可以通过 pip 安装
 [`tf-nightly-2.0-preview`](#2.0-nightly)。
 
 本文展示了 API 的 [示例用法](#examples)，不同 TensorFlow 版本的 API 详细列表请看 [1.X 版本到 2.0 版本 API 的改变](#differences)，和

@@ -137,7 +137,7 @@ WASM 具有可移植的 32 位浮点运算，可在所有设备之间提供精�
 
 **模型大小和计算需求**
 
-通常，当模型较小或您在意不具备 WebGL 支持（`OES_texture_float` 扩展）或 GPU 性能较弱的的低端设备时，WASM 是一种不错的选择。下表显示了在 2018 款 MacBook Pro 上使用 Chrome 基于 WebGL、WASM 和 CPU 后端针对官方支持的 5 种[模型](https://github.com/tensorflow/tfjs-models)的推断时间（自 TensorFlow.js 1.5.2 起）：
+通常，当模型较小或您在意不具备 WebGL 支持（`OES_texture_float` 扩展）或 GPU 性能较弱的低端设备时，WASM 是一种不错的选择。下表显示了在 2018 款 MacBook Pro 上使用 Chrome 基于 WebGL、WASM 和 CPU 后端针对官方支持的 5 种[模型](https://github.com/tensorflow/tfjs-models)的推断时间（自 TensorFlow.js 1.5.2 起）：
 
 **较小的模型**
 
